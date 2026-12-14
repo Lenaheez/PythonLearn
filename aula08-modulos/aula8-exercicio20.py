@@ -1,10 +1,13 @@
 import math
 import random
 
-alunos = ["João", "Maria","Pedro","Helena"]
+n1 = input('Nome do primeiro aluno: ')
+n2 = input('Nome do segundo aluno: ')
+n3 = input('Nome do terceiro aluno: ')
+n4 = input('Nome do quarto aluno: ')
 
-escolhido = random.choice(alunos)
+alunos = [n1,n2,n3,n4]
 
-
+escolhido = random.choice(alunos) #Random.choice sortear sem pesos, adicionando k=x
 
 print(f"o aluno escolhido foi {escolhido}")
